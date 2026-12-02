@@ -1,4 +1,3 @@
-
 # Block macOS Updates for OCLP
 
 A free, open-source app that blocks macOS updates and removes the "Update to the new macOS" banner and red notification badge. Everything is backed up first, with a one-click undo.
@@ -14,8 +13,9 @@ A free, open-source app that blocks macOS updates and removes the "Update to the
 
 ## Compatibility
 
-- **Ventura 13:** Verified (MacBook Air 2015, OCLP).
-- **Sequoia 15:** Partially verified.
+- **Ventura 13:** Verified working on MacBookAir7,2.
+- **Sonoma 14:** Verified working on MacBookAir7,2.
+- **Sequoia 15:** Verified working on MacBookAir7,2 (Red dot notification persists but the block is successful).
 - **Other versions:** Not tested.
 - **Apple Silicon:** Not tested.
 
@@ -23,17 +23,17 @@ A free, open-source app that blocks macOS updates and removes the "Update to the
 
 - Block automatic macOS updates.
 - Remove upgrade notifications and badges.
+- Status line on the menu shows whether the block is ON or OFF.
 - Check block status and repair if needed.
 - Restore previous settings with one-click undo.
+- Restart now button after blocking.
 - Automatic backups and debug reports.
 
 ## Usage
 
 1. Download the `.zip` file from this repository.
 2. Right-click `Block macOS Updates.app` and select **Open**.
-3. Choose **Block macOS Updates**.
-4. Enter your administrator password.
-5. Restart your Mac.
+3. Follow the instructions
 
 To reverse the changes, select **Undo the Block**.
 
